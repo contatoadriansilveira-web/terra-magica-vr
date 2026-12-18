@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terra Mágica – Montanha-Russa da Floresta Encantada (protótipo)</title>
+<style>
+  html,body{margin:0;height:100%;background:#05030f;overflow:hidden;font-family:system-ui,sans-serif;color:#fff}
+  #hud{position:fixed;left:12px;top:10px;font-size:13px;opacity:.85;text-shadow:0 0 6px #000;pointer-events:none}
+  #start{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+    background:radial-gradient(circle at 50% 40%,#2a1650,#05030f);z-index:5;text-align:center;padding:20px}
+  #start h1{margin:0;font-size:clamp(22px,4vw,40px);color:#ffe9a8;text-shadow:0 0 18px #b36bff}
+  #start p{margin:0;max-width:520px;opacity:.8}
+  button.go{font-size:18px;padding:12px 26px;border-radius:30px;border:0;background:#ffcf5c;color:#2a1650;cursor:pointer}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+</head>
+<body>
+<div id="start">
+  <h1>Terra Mágica · Floresta Encantada</h1>
+  <p>Protótipo de montanha-russa em VR (≈ 2 min). No Meta Quest 3, toque em <b>ENTER VR</b>. No computador, veja a prévia pelo botão abaixo.</p>
+  <button class="go" id="preview">Ver prévia na tela</button>
+  <div id="vrslot"></div>
+</div>
+<div id="hud"></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
