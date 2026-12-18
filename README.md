@@ -1,6 +1,8 @@
 # Terra Mágica Florybal – Montanha-Russa VR (protótipo)
 
-Passeio de 120 s (1,37 km, queda de ~31 m, pico ~80 km/h) em WebXR + Three.js. Tudo procedural, sem assets externos.
+Passeio de 120 s (1,37 km, queda de ~31 m, pico ~80 km/h) em WebXR + Three.js. Cenário de dia com árvores/montanhas/nuvens 3D do pack gratuito do repositório `magia` (`assets/`), céu procedural, borboletas, arco-íris e poeira de fada. A pista, o carrinho e os efeitos são procedurais.
+
+**Licença dos modelos em `assets/`**: confirmar a licença do pack antes de uso comercial.
 
 ## Rodar no PC
     cd terra-magica-vr && python3 -m http.server 8765
